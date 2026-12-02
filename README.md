@@ -5,34 +5,8 @@
   <br /><br />
 
   <!-- Neofetch Atari System Specs -->
-  <table>
-    <tr>
-      <td align="center" valign="middle">
-<pre>
-       /|\
-      / | \
-     /  |  \
-    /   |   \
-   /    |    \
-  /     |     \
- /      |      \
-</pre>
-      </td>
-      <td align="left" valign="middle">
-<pre>
-<b>root@atari-nix</b>
-----------------------------
-<b>OS:</b>       Unix / AtariOS 2600
-<b>HOST:</b>     Sector 7G // Earth
-<b>KERNEL:</b>   Coffee-Powered 6.8
-<b>UPTIME:</b>   99.9% (Low Sleep)
-<b>SHELL:</b>    zsh 5.9 (8-bit)
-<b>STACK:</b>    Python, JS, C, Rust
-<b>STATUS:</b>   Ready Player 1
-</pre>
-      </td>
-    </tr>
-  </table>
+ <!-- Custom Terminal Fastfetch SVG -->
+  <img src="./fastfetch.svg" alt="Fastfetch Terminal Specs" />
 
   <br />
 
@@ -67,7 +41,7 @@
 
   <!-- Animated Atari Snake Contribution Graph -->
   <p><code>[ ./snake.exe --eat-commits ]</code></p>
-  <img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg" alt="Atari Snake Animation" />
+  <img src="https://raw.githubusercontent.com/Vass-Inc/Vass-Inc/output/github-contribution-grid-snake-dark.svg" alt="Atari Snake Animation" />
 </div>
 
 ---
