@@ -1,0 +1,67 @@
+<svg width="800" height="340" viewBox="0 0 800 340" xmlns="http://w3.org">
+  <defs>
+    <!-- Analog Static Noise Filter -->
+    <filter id="crt-static">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch" result="noise"/>
+      <feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 0.08 0" in="noise" result="coloredNoise"/>
+      <feComposite operator="in" in2="SourceGraphic"/>
+    </filter>
+
+    <!-- CRT Scanline Pattern -->
+    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="2" fill="#000000" fill-opacity="0.28"/>
+    </pattern>
+  </defs>
+
+  <style>
+    .bg { fill: #182848; }
+    .bezel { fill: #10151C; stroke: #3A3F4B; stroke-width: 6; }
+    .text {
+      font-family: 'Courier New', Courier, monospace;
+      font-size: 16px;
+      fill: #E8EEF2;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+    .highlight { fill: #E9C46A; }
+    .dim { fill: #8FAADC; }
+    .cursor {
+      fill: #E8EEF2;
+      animation: blink 1s step-end infinite;
+    }
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0; }
+    }
+  </style>
+
+  <!-- Outer CRT Monitor Bezel -->
+  <rect x="3" y="3" width="794" height="334" rx="16" class="bezel"/>
+
+  <!-- Atari BASIC Blue Inner Screen -->
+  <rect x="18" y="18" width="764" height="304" rx="8" class="bg"/>
+
+  <!-- Atari Rainbow Stripe -->
+  <rect x="18" y="18" width="764" height="6" fill="#E63946"/>
+  <rect x="18" y="24" width="764" height="6" fill="#F4A261"/>
+  <rect x="18" y="30" width="764" height="6" fill="#E9C46A"/>
+  <rect x="18" y="36" width="764" height="6" fill="#2A9D8F"/>
+
+  <!-- Terminal Content (Edit your info here!) -->
+  <text x="40" y="75" class="text dim">ATARI 800XL OS REV. 2 - READY</text>
+  <text x="40" y="110" class="text">10 REM *** DEVELOPER PROFILE ***</text>
+  <text x="40" y="138" class="text">20 LET USER$ = <tspan class="highlight">"YOUR_HANDLE"</tspan></text>
+  <text x="40" y="166" class="text">30 LET ROLE$ = <tspan class="highlight">"SYSTEMS &amp; RETRO DEV"</tspan></text>
+  <text x="40" y="194" class="text">40 LET STACK$ = <tspan class="highlight">"C, RUST, PYTHON, ASM"</tspan></text>
+  <text x="40" y="222" class="text">50 PRINT "STATUS: BUILDING COOL STUFF"</text>
+  <text x="40" y="260" class="text">RUN</text>
+  <text x="40" y="290" class="text">READY</text>
+
+  <!-- Blinking Block Cursor -->
+  <rect x="40" y="298" width="12" height="16" class="cursor"/>
+
+  <!-- Static & Scanline Overlays -->
+  <rect x="18" y="18" width="764" height="304" rx="8" fill="#FFFFFF" filter="url(#crt-static)" pointer-events="none"/>
+  <rect x="18" y="18" width="764" height="304" rx="8" fill="url(#scanlines)" pointer-events="none"/>
+</svg>
+
