@@ -6,7 +6,7 @@
 
   <!-- Neofetch Atari System Specs -->
  <!-- Custom Terminal Fastfetch SVG -->
-  <img src="./fastfetch.svg" alt="Fastfetch Terminal Specs" />
+  <img src="./atari-terminal.svg" alt="Fastfetch Terminal Specs" />
 
   <br />
 
