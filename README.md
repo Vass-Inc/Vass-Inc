@@ -30,3 +30,8 @@
   <img src="https://img.shields.io/badge/JAVASCRIPT-0B0C10?style=for-the-badge&logo=javascript&logoColor=E4000F" />
   <img src="https://img.shields.io/badge/DOCKER-0B0C10?style=for-the-badge&logo=docker&logoColor=00A859" />
 </div>
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Vass-Inc&show_icons=true&bg_color=0B0C10&title_color=FFD500&text_color=FF6B00&icon_color=E4000F&border_color=333333&hide_border=false" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vass-Inc&layout=compact&bg_color=0B0C10&title_color=FFD500&text_color=00A859&border_color=333333" height="165" />
+</div>
