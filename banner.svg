@@ -27,12 +27,12 @@
 
   
   <g font-family="&#39;Courier New&#39;, Courier, monospace" font-size="16" font-weight="bold" letter-spacing="1">
-    <text x="40" y="75" fill="#8FAADC">ATARI 800XL OS REV. 2 - READY</text>
-    <text x="40" y="110" fill="#E8EEF2">10 REM *** DEVELOPER PROFILE ***</text>
-    <text x="40" y="138" fill="#E8EEF2">20 LET USER$ = <tspan fill="#E9C46A">"Vass"</tspan></text>
-    <text x="40" y="166" fill="#E8EEF2">30 LET ROLE$ = <tspan fill="#E9C46A">"SYSTEMS &amp; RETRO DEV"</tspan></text>
-    <text x="40" y="194" fill="#E8EEF2">40 LET STACK$ = <tspan fill="#E9C46A">"C, RUST, PYTHON, ASM"</tspan></text>
-    <text x="40" y="222" fill="#E8EEF2">50 PRINT "STATUS: BUILDING COOL STUFF"</text>
+    <text x="40" y="75" fill="#8FAADC">OS REV. 2 - READY</text>
+    <text x="40" y="110" fill="#E8EEF2">REM *** DEVELOPER PROFILE ***</text>
+    <text x="40" y="138" fill="#E8EEF2">USER = <tspan fill="#E9C46A">"Vass"</tspan></text>
+    <text x="40" y="166" fill="#E8EEF2">ROLE = <tspan fill="#E9C46A">"Not assigned"</tspan></text>
+    <text x="40" y="194" fill="#E8EEF2">STACK = <tspan fill="#E9C46A">"C, RUST, PYTHON, ASM"</tspan></text>
+    <text x="40" y="222" fill="#E8EEF2">"STATUS: Studying...Working..."</text>
     <text x="40" y="260" fill="#E8EEF2">RUN</text>
     <text x="40" y="290" fill="#E8EEF2">READY</text>
   </g>
