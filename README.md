@@ -67,7 +67,7 @@
 
   <!-- Animated Atari Snake Contribution Graph -->
   <p><code>[ ./snake.exe --eat-commits ]</code></p>
-  <img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg" alt="Atari Snake Animation" />
+  <img src="https://raw.githubusercontent.com/Vass-Inc/Vass-Inc/output/github-contribution-grid-snake-dark.svg" alt="Atari Snake Animation" />
 </div>
 
 ---
